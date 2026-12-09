@@ -4,11 +4,11 @@
 
 [Open easymeta](https://aureliotobias.shinyapps.io/easymeta/)
 
+GNU General Public License version 2 (GPL-2.0-only). See [LICENSE](LICENSE).
+
 ---
 
 * **app.R** – R Shiny application.
 * **www** – files used by the application interface.
 * **bcgtrial.xlsx** – example dataset of BCG vaccine trials in Excel format.
 * **bcgtrial.csv** – example dataset of BCG vaccine trials in CSV format.
-
-GNU General Public License version 2 (GPL-2.0-only). See [LICENSE](LICENSE).
