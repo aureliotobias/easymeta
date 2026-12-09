@@ -210,7 +210,7 @@ ui <- fluidPage(
                               div(class = "home-mark",
                                   tags$img(src = "easymeta_logo_matched.svg", alt = "easymeta forest plot emblem")),
                               p(class = "home-description",
-                                "Free online software for conducting meta-analysis in R, built with Shiny.")),
+                                "Free online software for conducting pairwise meta-analysis in R, built with Shiny.")),
                           div(class = "home-credits",
                               p("Application developed by Aurelio Tobías, Cristian Tebé, and Pau Satorra."))
                  ),
@@ -262,6 +262,7 @@ ui <- fluidPage(
                             tabPanel("How to use the app",
                               div(class = "help-step", HTML("
                                 <h4>Step 1. Load your data</h4>
+                                <p>easymeta performs pairwise meta-analysis.</p>
                                 <p>In the <b>Data</b> menu, click <b>Upload data</b> and choose a comma-separated CSV file (.csv) or an Excel workbook (.xlsx or .xls). For Excel, select the <b>Excel worksheet</b>.</p>
                                 <p>The file must contain one row per study and include at least two studies. The first row must contain variable names, which can be named freely. The columns must follow the order shown for each format below.</p>
                                 <h5>Summary statistics</h5>
@@ -326,7 +327,7 @@ ui <- fluidPage(
                             tabPanel("About",
                               div(class = "help-step",
                                 p(strong("Meta-analysis made easy"),
-                                  " is a Shiny web application that provides an easy-to-use interface for analysing meta-analysis data and visualising results, using the R package ",
+                                  " is a Shiny web application that provides an easy-to-use interface for conducting pairwise meta-analysis and visualising results, using the R package ",
                                   tags$a(href = "https://link.springer.com/book/10.1007/978-3-319-21416-0",
                                          target = "_blank", rel = "noopener noreferrer", "meta"),
                                   paste0(" (version ", as.character(package_version(getNamespaceVersion("meta"))), ")."))),
