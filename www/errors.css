@@ -1,0 +1,2 @@
+.app-error, .shiny-output-error, .shiny-notification-error,
+.shiny-notification-error .shiny-notification-content-text { color: #B42318 !important; }
