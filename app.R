@@ -1,5 +1,6 @@
 # easymeta: Shiny application
-# Aurelio Tobías, Cristian Tebé and Pau Satorra
+# Copyright (C) 2026 Aurelio Tobías, Cristian Tebé and Pau Satorra
+# Licensed under the GNU General Public License, version 2.
 
 # Packages
 library(shiny)
