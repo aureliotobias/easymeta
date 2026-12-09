@@ -213,7 +213,7 @@ ui <- fluidPage(
                               p(class = "home-description",
                                 "Free online software for conducting pairwise meta-analysis in R, built with Shiny.")),
                           div(class = "home-credits",
-                              p("Application developed by Aurelio Tobías, Cristian Tebé, and Pau Satorra."))
+                              p("Copyright (C) 2026 Aurelio Tobías, Cristian Tebé, and Pau Satorra. Licensed under the GNU General Public License, version 2."))
                  ),
                  tabPanel("Data",
                    sidebarLayout(
