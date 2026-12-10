@@ -95,7 +95,8 @@ prepare_analysis <- function(dat, source, type, effect, model, moderator) {
   sm <- c("OR", "RR", "RD", "MD", "SMD")[as.integer(effect)]
   common <- model != "3"
   args <- list(studlab = work$study, data = work, sm = sm, common = common,
-               random = !common, method.tau = "DL", method.random.ci = "classic")
+               random = !common, method.tau = "DL", method.random.ci = "classic",
+               text.common = "Fixed effects model", text.w.common = "fixed")
   if (!raw) {
     transform <- if (effect %in% c("1", "2")) log else identity
     args$TE <- transform(dat[[3]])
@@ -194,6 +195,8 @@ ui <- fluidPage(
     .plot-canvas { min-width: 700px; }
     .btn { margin-bottom: 5px; }
     .btn-primary { margin-top: 16px; }
+    #go { box-shadow: 0 3px 0 #285e50; transition: transform 0.08s ease, box-shadow 0.08s ease; }
+    #go:active { transform: translateY(3px); box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.2); }
     pre { white-space: pre-wrap; background: white; border: 1px solid #d3d3d3;
       border-radius: 4px; padding: 18px 24px; }
     .table { background: white; }
@@ -345,7 +348,7 @@ ui <- fluidPage(
                                   tags$li("Cristian Tebé (", tags$a(href = "mailto:ctebe@igtp.cat", "ctebe@igtp.cat"), ")"),
                                   tags$li("Pau Satorra (", tags$a(href = "mailto:psatorra@igtp.cat", "psatorra@igtp.cat"), ")"))),
                               div(class = "help-step", style = "background: #E8F3F1;",
-                                p(strong("easymeta"), ", version 2.0.0 (Dec. 2026)"))
+                                p(strong("easymeta"), ", version 3.0.0 (Dec. 2026)"))
 
                           )
                           )
@@ -875,8 +878,12 @@ server <- function(input, output, session){
     }
   })
   
-  output$go_mr_fact <- renderPrint({ print(regression_model()) })
-  output$go_mr_cont_print <- renderPrint({ print(regression_model()) })
+  print_regression <- function() {
+    out <- capture.output(print(regression_model()))
+    cat(gsub("common[ -]effects? model", "Fixed effects model", out, ignore.case = TRUE), sep = "\n")
+  }
+  output$go_mr_fact <- renderPrint({ print_regression() })
+  output$go_mr_cont_print <- renderPrint({ print_regression() })
 
   mr_cont_plot <- function(){
     par(family = "sans", cex = 1, mar = c(5, 5, 2, 2))
