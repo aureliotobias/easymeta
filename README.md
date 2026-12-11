@@ -8,6 +8,5 @@
 
 * **app.R** – R Shiny application.
 * **www** – files used by the application interface.
-* **bcgtrial.xlsx** and **bcgtrial.csv** – example dataset of BCG vaccine trials.
-
-Colditz GA, Brewer TF, Berkey CS, et al. [Efficacy of BCG vaccine in the prevention of tuberculosis: meta-analysis of the published literature](https://doi.org/10.1001/jama.1994.03510330076038). **JAMA** 1994;271:698–702.
+* **bcgtrial.xlsx** example dataset in Excel format on [BCG vaccination for tuberculosis prevention](https://doi.org/10.1001/jama.1994.03510330076038).
+* **bcgtrial.csv** – example dataset in CSV format.
