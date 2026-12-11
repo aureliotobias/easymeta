@@ -6,8 +6,6 @@ Version 3.0.0
 
 [Open easymeta](https://aureliotobias.shinyapps.io/easymeta/)
 
-[GitHub repository](https://github.com/aureliotobias/easymeta)
-
 GNU General Public License version 2 (GPL-2.0-only). See [LICENSE](LICENSE).
 
 ---
