@@ -4,6 +4,8 @@
 
 [Open easymeta](https://aureliotobias.shinyapps.io/easymeta/)
 
+GNU General Public License version 2 (GPL-2.0-only). See [LICENSE](LICENSE).
+
 ---
 
 * **app.R** – R Shiny application.
