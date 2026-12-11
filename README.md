@@ -1,8 +1,12 @@
 ## easymeta
 
+Version 3.0.0
+
 **easymeta** is a web application for conducting pairwise meta-analysis in R, built with Shiny.
 
 [Open easymeta](https://aureliotobias.shinyapps.io/easymeta/)
+
+[GitHub repository](https://github.com/aureliotobias/easymeta)
 
 GNU General Public License version 2 (GPL-2.0-only). See [LICENSE](LICENSE).
 
